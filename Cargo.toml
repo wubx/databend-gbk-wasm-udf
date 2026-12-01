@@ -1,0 +1,20 @@
+[package]
+name = "databend-wasm-gbk"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+description = "Databend Wasm UDF: decode GBK bytes to UTF-8"
+repository = "https://github.com/wubx/databend-gbk-wasm-udf"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+arrow-udf = "=0.6.2"
+base64 = "=0.22.1"
+encoding_rs = "=0.8.35"
+
+[dev-dependencies]
+arrow-array = "=54.3.1"
+arrow-schema = "=54.3.1"
